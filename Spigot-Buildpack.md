@@ -3,7 +3,7 @@ The object of the [Spigot](http://spigotmc.org/) buildpack is to make it easy to
 Another feature of the buildpack will be to specify where to download the files for the world we want to host and where to save the world when the server shuts down.
 
 Development tasks:
- 1. Make an initial buildpack that starts a minecraft server.
+ 1. Make an initial [buildpack](http://docs.cloudfoundry.org/buildpacks/custom.html) that starts a minecraft server.
 
 The add the following features:
  2. Download a world for the server.
