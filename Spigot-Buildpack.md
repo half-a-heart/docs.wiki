@@ -1,0 +1,3 @@
+The object of the [Spigot](http://spigotmc.org/) buildpack is to make it easy to start a new code project for a plugin and launch it in a new Minecraft server. Since for many servers we will want to run more than one plugin at a time, we also need a mechanism to indicate that we want a set of plugins to be downloaded and installed when the server is launched.
+
+Another feature of the buildpack will be to specify where to download the files for the world we want to host and where to save the world when the server shuts down.
