@@ -16,4 +16,5 @@ The add the following features:
 We will start by exploring other buildpacks that may serve as a good basis for the one we want to create:
  1. Has anyone else already created a Minecraft buildpack?
  2. Is the generic Java buildpack a good start?
- 3. Is the generic binary buildpack a good start?
+ 3. Are there other Java-based tools that would serve as a good starting point?
+ 4. Is the generic binary buildpack a good start?
