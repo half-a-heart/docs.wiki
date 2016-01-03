@@ -7,4 +7,7 @@ The Half-a-Heart project is intended to create a development environment for Min
 
 This document describes design, plans and progress of creating these capabilities.
 
+See [our plans](https://github.com/half-a-heart/docs/wiki/Our-Plans) for more information.
+
+-Bea
 
