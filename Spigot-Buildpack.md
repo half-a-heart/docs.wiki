@@ -14,12 +14,23 @@ The add the following features:
 
 # Project Notes
 We will start by exploring other buildpacks that may serve as a good basis for the one we want to create:
-_ 1. Has anyone else already created a Minecraft buildpack?_
+
+_1. Has anyone else already created a Minecraft buildpack?_
+
 > Yes. Github's mhsjlw [minecraft-buildpack](https://github.com/mhsjlw/minecraft-buildpack) project offers a strong start which includes support for saving to S3, though it lacks plugin support. The main issue we see is that it uses [ngrok](https://ngrok.com) and appears to require more open ports than Bluemix will allow.
 
 Anyone else?
 > An IBM [tutorial](https://www.ibm.com/developerworks/cloud/library/cl-bluemix-minecraft-watson-trs-4/) describes using Bluemix to host a Minecraft server and plugins using Docker containers. The Dockerfile used by the project provides some additional [guidance](https://github.com/kgb1001001/minecraft-project/blob/master/spigot/dockerfile). 
 
- 2. Is the generic Java buildpack a good start?
- 3. Are there other Java-based tools that would serve as a good starting point?
- 4. Is the generic binary buildpack a good start?
+_2. Is the generic Java buildpack a good start?_
+
+We may need this if we want the buildpack to help with compilation of the plugin, otherwise we may be able to live without this complexity.
+
+_3. Are there other Java-based tools that would serve as a good starting point?_
+
+Hopefully we won't have to look to closely here but if we get stuck, we may need to.
+
+_4. Is the generic binary buildpack a good start?_
+
+An option of last resort though this may be the simplest.
+
