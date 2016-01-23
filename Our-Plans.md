@@ -6,7 +6,7 @@ After initial experiments with Cloud Foundry buildpacks, we concluded that it wo
 
 Next steps are as follows:
 
-## Preserving Worlds (storage on containers will be unreliable)
+## Preserving Worlds (container storage will be unreliable)
 
 We need to find an easy way to copy worlds off of the container and into more permanent storage since the containers can disappear at any time. One idea is to use the object storage service provided by BlueMix and to modify the NodeJS MineOS control panel to allow us to easily archive and restore worlds using the storage service. 
 
