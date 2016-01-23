@@ -17,7 +17,7 @@ Since modifying the MineOS control panel will be the most time consuming part of
 We need to figure out how we want our development and deployment process to work when it comes to building custom plugins. One idea would be to push completed plugins to some kind of plugin storage repository and to modify the NodeJS MineOS control panel to allow us to select plugins from a the repository to download and install into a running Minecraft server. This seems like a good long term solution, though it will take some good coding time to accomplish. The quick and dirty approach--which will be a pain to maintain long term--would be to setup our development pipeline to deploy the plugins to the running container as a final step. While this will work nicely from the development perspective since there will be no extra steps to install the plugin, every time our target Minecraft server moves or gets a new IP address we will have to update our deployment process.
 
 we will start by using [empty-spigot-plugin] (https://github.com/ReneHollander/empty-spigot-plugin)
-
+we'll have to install [Gradle] (http://gradle.org/gradle-download/) 
 # Historical Notes
 
 Jan 3, 2016
