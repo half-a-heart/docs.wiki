@@ -6,11 +6,15 @@ After initial experiments with Cloud Foundry buildpacks, we concluded that it wo
 
 Next steps are as follows:
 
-1. We need to find an easy way to copy worlds off of the container and into more permanent storage since the containers can disappear at any time. One idea is to use the object storage service provided by BlueMix and to modify the NodeJS MineOS control panel to allow us to easily archive and restore worlds using the storage service. 
+## Preserving Worlds (storage on containers will be unreliable)
+
+We need to find an easy way to copy worlds off of the container and into more permanent storage since the containers can disappear at any time. One idea is to use the object storage service provided by BlueMix and to modify the NodeJS MineOS control panel to allow us to easily archive and restore worlds using the storage service. 
 
 Since modifying the MineOS control panel will be the most time consuming part of this, an nice first step would be to get the the object storage service connected to the MineOS container and then have a cronjob that would periodically copy archives into the storage service and then back to the MineOS import directory so that if a container were ever lost, the worlds would still be available. This could be done via a simple script which becomes part of the Docker image and the cronjob could be installed in the Dockerfile itself or in a startup script. The next question is whether to start by forking the Docker project we have been using or the NodeJS control panel.
 
-2. We need to figure out how we want our development and deployment process to work when it comes to building custom plugins. One idea would be to push completed plugins to some kind of plugin storage repository and to modify the NodeJS MineOS control panel to allow us to select plugins from a the repository to download and install into a running Minecraft server. This seems like a good long term solution, though it will take some good coding time to accomplish. The quick and dirty approach--which will be a pain to maintain long term--would be to setup our development pipeline to deploy the plugins to the running container as a final step. While this will work nicely from the development perspective since there will be no extra steps to install the plugin, every time our target Minecraft server moves or gets a new IP address we will have to update our deployment process.
+## Developing and Installing Plugins
+
+We need to figure out how we want our development and deployment process to work when it comes to building custom plugins. One idea would be to push completed plugins to some kind of plugin storage repository and to modify the NodeJS MineOS control panel to allow us to select plugins from a the repository to download and install into a running Minecraft server. This seems like a good long term solution, though it will take some good coding time to accomplish. The quick and dirty approach--which will be a pain to maintain long term--would be to setup our development pipeline to deploy the plugins to the running container as a final step. While this will work nicely from the development perspective since there will be no extra steps to install the plugin, every time our target Minecraft server moves or gets a new IP address we will have to update our deployment process.
 
 # Historical Notes
 
